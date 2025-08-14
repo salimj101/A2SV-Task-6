@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Job Listing Dashboard
 
-## Getting Started
+This is a Next.js application for displaying job opportunities in a card-based dashboard. The project uses the App Router, TypeScript, Tailwind CSS, and dynamic server-side rendering for up-to-date job data.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Landing Page:** Shows a list of job cards with company avatars, job title, location, and categories.
+- **Job Description Page:** Displays detailed information about each job, including responsibilities, ideal candidate traits, and event details.
+- **Dynamic Avatars:** Each job card displays a company-specific avatar image.
+- **Responsive Design:** Built with Tailwind CSS for modern, responsive UI.
+- **Data Source:** Job data is loaded from a local `jobs.json` file for easy updates.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Screenshots
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Dashboard
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+![Dashboard](public/task6-1.jpg)
 
-## Learn More
+### Job Description
 
-To learn more about Next.js, take a look at the following resources:
+![Job Description](public/task6-2.jpg)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## How to Run
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open your browser at `http://localhost:3000` to view the dashboard.
 
-## Deploy on Vercel
+## Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `src/app/page.tsx` — Landing page (job list)
+- `src/app/job-description/[id]/page.tsx` — Job description details
+- `components/JobCard.tsx` — Card component for job listings
+- `public/` — Avatar images for companies
+- `jobs.json` — Job data source
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Customization
+
+- Add or update jobs in `jobs.json`.
+- Add new avatar images to the `public` folder and update logic in `JobCard.tsx` as needed.
+
+## Technologies Used
+
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+
+## Author
+
+Built for A2SV project phase Task-6.
